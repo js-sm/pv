@@ -334,7 +334,7 @@
 #silktide-modal fieldset {
   padding: 0px;
   border: none;
-  margin: 0px 0px 32px;
+  margin: 0px 0px 0px;
 }
 
 #silktide-modal fieldset:last-of-type {
